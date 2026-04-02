@@ -1,0 +1,7 @@
+src/
+tsconfig.json
+tsconfig.*.json
+*.ts
+!*.d.ts
+.turbo/
+node_modules/
